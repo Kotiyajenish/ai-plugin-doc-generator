@@ -87,7 +87,7 @@
 
 .apdg-tabs .nav-tab {
 	background: rgba(30, 41, 59, 0.4);
-	color: var(--apdg-text-muted);
+	color: #ffffff;
 	border: 1px solid var(--apdg-card-border);
 	border-bottom: none;
 	border-radius: 8px 8px 0 0;
@@ -119,6 +119,8 @@
 
 .apdg-tab-content .apdg-tab-pane.active {
 	display: block;
+	margin-bottom: 20px;
+	padding-top: 20px;
 }
 
 @keyframes apdgFadeIn {
@@ -132,6 +134,8 @@
 	grid-template-columns: 350px 1fr;
 	gap: 25px;
 	align-items: start;
+	margin-bottom: 20px;
+	padding-top: 20px;
 }
 
 @media (max-width: 900px) {
@@ -745,19 +749,19 @@
 }
 
 .apdg-history-table td {
-	color: var(--apdg-text-muted) !important;
+	color: #000000 !important;
 	border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
 	vertical-align: middle !important;
 }
 
 .apdg-history-table tr:hover td {
 	background: rgba(255, 255, 255, 0.02) !important;
-	color: #ffffff !important;
+	color: #000000 !important;
 }
 
 .apdg-history-table .row-title {
 	font-weight: 600;
-	color: var(--apdg-text) !important;
+	color: #000000 !important;
 }
 
 .apdg-history-actions {
